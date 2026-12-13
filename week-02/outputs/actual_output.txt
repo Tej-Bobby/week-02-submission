@@ -1,0 +1,37 @@
+WEEK 02 - INDEPENDENT PRACTICAL OUTPUT
+=============================================
+Study hours: [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]
+Quiz marks:  [42, 48, 55, 62, 68, 74, 81, 88]
+
+Study-hours descriptive statistics:
+  mean: 2.812500
+  median: 2.750000
+  population_variance: 1.558594
+  sample_variance: 1.781250
+  population_std_dev: 1.248437
+  sample_std_dev: 1.334635
+
+Dot product [1,2,3] · [4,5,6] = 32.000000
+Population covariance (hours, marks) = 18.640625
+Pearson correlation = 0.994997
+
+Gradient descent (500 iterations, standardized study hours):
+  rate=0.01: initial loss=2208.875000, final loss=1.220993, weights=[64.32456122300361, 14.833070612740428]
+  rate=0.1: initial loss=2208.875000, final loss=1.123747, weights=[64.74999999999994, 14.931175649146448]
+
+Outlier test: replace 5.0 study hours with 25.0
+  mean: 2.812500 -> 5.312500
+  median: 2.750000 -> 2.750000
+  population_variance: 1.558594 -> 56.246094
+  sample_variance: 1.781250 -> 64.281250
+  population_std_dev: 1.248437 -> 7.499740
+  sample_std_dev: 1.334635 -> 8.017559
+
+Constant-vector test: [5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0]
+  standard deviation = 0.000000
+  Correlation involving this constant vector is undefined (division by zero); return NaN rather than divide.
+
+Observation:
+  The 0.1 learning rate reduces loss faster than 0.01 on this standardized input.
+  The 25-hour outlier pulls the mean and variance upward, while the median changes much less.
+  Correlation is positive here, but it describes association only and does not establish causation.\n
